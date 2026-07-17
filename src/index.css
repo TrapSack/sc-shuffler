@@ -13,6 +13,9 @@
   /* Dynamic accent — overwritten at runtime from the current track artwork. */
   --tss-accent: #ff5500;
   --tss-accent-foreground: #ffffff;
+  /* Soft translucent variants of the accent, used for glows and tints. */
+  --tss-glow: color-mix(in srgb, var(--tss-accent) 45%, transparent);
+  --tss-tint: color-mix(in srgb, var(--tss-accent) 14%, transparent);
 
   --background: oklch(0.16 0 0);
   --foreground: oklch(0.97 0 0);
@@ -71,5 +74,15 @@
 @layer base {
   * {
     @apply border-border outline-ring/50;
+  }
+}
+
+@keyframes tss-shimmer {
+  0%,
+  100% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 1;
   }
 }

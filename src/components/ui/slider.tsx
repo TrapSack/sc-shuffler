@@ -36,18 +36,18 @@ const Slider = ({
     >
       <SliderPrimitive.Track
         data-slot="slider-track"
-        className="bg-muted relative grow overflow-hidden rounded-full h-1"
+        className="bg-muted/60 relative grow overflow-hidden rounded-full h-1.5"
       >
         <SliderPrimitive.Range
           data-slot="slider-range"
-          className="bg-primary absolute h-full"
+          className="from-primary/70 to-primary absolute h-full bg-linear-to-r"
         />
       </SliderPrimitive.Track>
       {Array.from({ length: _values.length }, (_, index) => (
         <SliderPrimitive.Thumb
           data-slot="slider-thumb"
           key={index}
-          className="border-primary bg-background ring-ring/50 block size-3 shrink-0 rounded-full border shadow-sm transition-[color,box-shadow] hover:ring-4 focus-visible:ring-4 focus-visible:outline-none"
+          className="border-background bg-primary ring-ring/50 block size-3.5 shrink-0 rounded-full border-2 shadow-[0_0_10px_var(--tss-glow)] transition-transform hover:scale-125 hover:ring-4 focus-visible:scale-125 focus-visible:ring-4 focus-visible:outline-none"
         />
       ))}
     </SliderPrimitive.Root>

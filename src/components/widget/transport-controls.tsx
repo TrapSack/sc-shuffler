@@ -9,18 +9,32 @@ export const TransportControls = () => {
   const { isPaused, togglePlay } = usePlayback();
 
   return (
-    <div className="flex items-center justify-center gap-2.5 px-3 pb-3">
-      <Button variant="secondary" size="icon-sm" onClick={() => void prev()}>
+    <div className="flex items-center justify-center gap-3 px-3.5 pb-3.5">
+      <Button
+        variant="secondary"
+        size="icon-sm"
+        className="rounded-full"
+        onClick={() => void prev()}
+      >
         <SkipBack className="fill-current" />
       </Button>
-      <Button size="icon-lg" onClick={togglePlay}>
+      <Button
+        size="icon-lg"
+        className="transition-transform hover:scale-105"
+        onClick={togglePlay}
+      >
         {isPaused ? (
-          <Play className="fill-current" />
+          <Play className="ml-0.5 fill-current" />
         ) : (
           <Pause className="fill-current" />
         )}
       </Button>
-      <Button variant="secondary" size="icon-sm" onClick={() => void next()}>
+      <Button
+        variant="secondary"
+        size="icon-sm"
+        className="rounded-full"
+        onClick={() => void next()}
+      >
         <SkipForward className="fill-current" />
       </Button>
     </div>
