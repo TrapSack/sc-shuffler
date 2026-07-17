@@ -1,8 +1,8 @@
 {
     "manifest_version": 3,
-    "name": "SoundCloud True Shuffle",
+    "name": "SC Shuffler",
     "version": "5.0.1",
-    "description": "Fixes SoundCloud's broken shuffle. Loads all tracks, actually random, works in background tabs.",
+    "description": "SoundCloud's shuffle only randomizes the handful of tracks it has lazily loaded so far — the rest of your playlist never gets picked. SC Shuffler force-loads the entire list first, then truly shuffles every single track, not just the first page.",
     "content_scripts": [
         {
             "matches": [
