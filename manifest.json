@@ -1,7 +1,7 @@
 {
     "manifest_version": 3,
     "name": "SC Shuffler",
-    "version": "5.0.1",
+    "version": "1.0.0",
     "description": "SoundCloud's shuffle only randomizes the handful of tracks it has lazily loaded so far — the rest of your playlist never gets picked. SC Shuffler force-loads the entire list first, then truly shuffles every single track, not just the first page.",
     "content_scripts": [
         {

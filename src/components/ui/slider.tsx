@@ -40,7 +40,7 @@ const Slider = ({
       >
         <SliderPrimitive.Range
           data-slot="slider-range"
-          className="from-primary/70 to-primary absolute h-full bg-linear-to-r"
+          className="bg-primary absolute h-full"
         />
       </SliderPrimitive.Track>
       {Array.from({ length: _values.length }, (_, index) => (
