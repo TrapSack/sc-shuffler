@@ -1,0 +1,17 @@
+{
+    "manifest_version": 3,
+    "name": "SoundCloud True Shuffle",
+    "version": "5.0.1",
+    "description": "Fixes SoundCloud's broken shuffle. Loads all tracks, actually random, works in background tabs.",
+    "content_scripts": [
+        {
+            "matches": [
+                "https://soundcloud.com/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "run_at": "document_end"
+        }
+    ]
+}
